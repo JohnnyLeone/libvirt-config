@@ -1,0 +1,7 @@
+<network>
+  <name>v44-br</name>
+  <uuid>3d896e4e-1cc5-45f5-bea8-322aa7f16288</uuid>
+  <forward mode='bridge'/>
+  <bridge name='hostbr0.44'/>
+</network>
+

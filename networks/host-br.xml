@@ -1,0 +1,7 @@
+<network>
+  <name>host-br</name>
+  <uuid>a724907b-d597-4999-83b7-e1a535341c49</uuid>
+  <forward mode='bridge'/>
+  <bridge name='hostbr0'/>
+</network>
+

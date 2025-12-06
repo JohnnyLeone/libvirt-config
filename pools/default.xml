@@ -1,0 +1,18 @@
+<pool type='dir'>
+  <name>default</name>
+  <uuid>15921c15-8dbd-4917-a294-5b14473e749e</uuid>
+  <capacity unit='bytes'>963173240832</capacity>
+  <allocation unit='bytes'>190203707392</allocation>
+  <available unit='bytes'>772969533440</available>
+  <source>
+  </source>
+  <target>
+    <path>/data/libvirt/disks</path>
+    <permissions>
+      <mode>0711</mode>
+      <owner>0</owner>
+      <group>0</group>
+    </permissions>
+  </target>
+</pool>
+

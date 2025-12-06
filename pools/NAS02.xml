@@ -1,0 +1,15 @@
+<pool type='iscsi'>
+  <name>NAS02</name>
+  <uuid>ccfd298c-20d3-4ebb-a038-f1835c82650b</uuid>
+  <capacity unit='bytes'>7681240727552</capacity>
+  <allocation unit='bytes'>7681240727552</allocation>
+  <available unit='bytes'>0</available>
+  <source>
+    <host name='192.168.42.11' port='3260'/>
+    <device path='iqn.2012-06.org.openwrt:target1'/>
+  </source>
+  <target>
+    <path>/dev/disk/by-path</path>
+  </target>
+</pool>
+

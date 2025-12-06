@@ -1,0 +1,18 @@
+<pool type='dir'>
+  <name>dirpool</name>
+  <uuid>837c1246-3ab3-41ff-a210-bf3969dd668c</uuid>
+  <capacity unit='bytes'>19488653312</capacity>
+  <allocation unit='bytes'>17368576000</allocation>
+  <available unit='bytes'>2120077312</available>
+  <source>
+  </source>
+  <target>
+    <path>/</path>
+    <permissions>
+      <mode>0755</mode>
+      <owner>0</owner>
+      <group>0</group>
+    </permissions>
+  </target>
+</pool>
+

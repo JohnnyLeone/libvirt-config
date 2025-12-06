@@ -1,0 +1,18 @@
+<pool type='dir'>
+  <name>LOCALSTORE_ISOS</name>
+  <uuid>68ad6721-5651-40d3-8fb7-88f6cc938262</uuid>
+  <capacity unit='bytes'>963173240832</capacity>
+  <allocation unit='bytes'>190203707392</allocation>
+  <available unit='bytes'>772969533440</available>
+  <source>
+  </source>
+  <target>
+    <path>/data/libvirt/isos</path>
+    <permissions>
+      <mode>0711</mode>
+      <owner>0</owner>
+      <group>0</group>
+    </permissions>
+  </target>
+</pool>
+

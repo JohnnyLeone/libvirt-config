@@ -1,0 +1,15 @@
+<pool type='logical'>
+  <name>NAS02_lvm</name>
+  <uuid>ff32934a-75a0-4dfd-b90d-a806065ad239</uuid>
+  <capacity unit='bytes'>7681238630400</capacity>
+  <allocation unit='bytes'>674314059776</allocation>
+  <available unit='bytes'>7006924570624</available>
+  <source>
+    <name>NAS02_lvm</name>
+    <format type='lvm2'/>
+  </source>
+  <target>
+    <path>/dev/NAS02_lvm</path>
+  </target>
+</pool>
+
